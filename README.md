@@ -20,7 +20,7 @@
   <a href="http://www.linkedin.com/in/ranga-rao-naidu" target="_blank">
     <img src="assets/linkedin-button.svg" height="42" alt="LinkedIn Profile" />
   </a>&nbsp;&nbsp;
-  <a href="https://portfolio-9a4ns1408-ranga-rao-naidus-projects.vercel.app/#work" target="_blank">
+  <a href="https://portfolio-9a4ns1408-ranga-rao-naidus-projects.vercel.app/" target="_blank">
     <img src="assets/portfolio-button.svg" height="42" alt="Portfolio Website" />
   </a>&nbsp;&nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rangaraonaidu143@gmail.com" target="_blank" rel="noopener noreferrer">
